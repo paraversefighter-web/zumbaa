@@ -1,0 +1,8 @@
+{
+  "name": "Remix zumba",
+  "description": "A nested, infinitely-deep daily and weekly goal-tracking app with multi-level sub-goals, daily habit streak counter, end-of-day reviews & weekly summaries, carry-forward logic, categories & labels, drag-and-drop priority reordering, custom time-blocking, progress tracking, and multi-day scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

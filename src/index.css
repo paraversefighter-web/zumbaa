@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #fdfcf9;
+    --ink: #1c1c1c;
+    --accent: #1c1c1c;
+    --ink-faint: rgba(28, 28, 28, 0.08);
+    --ink-muted: rgba(28, 28, 28, 0.55);
+  }
+
+  ::selection {
+    background: #e0dcd0;
+    color: #1c1c1c;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'Space Mono', monospace;
+}
+
+.mono {
+  font-family: 'Space Mono', monospace;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+}
+
+.nav-item {
+  cursor: pointer;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.nav-item.active {
+  border-bottom-color: currentColor;
+}
+
+.btn-round {
+  background: var(--ink);
+  color: var(--bg);
+  border: none;
+  cursor: pointer;
+  border-radius: 99px;
+  font-weight: 600;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-round:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.btn-round:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.tag {
+  font-size: 0.6rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  margin-right: 0.25rem;
+  transition: all 0.2s ease;
+}
+
+.minimal-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid currentColor;
+  padding: 0.75rem 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  background: transparent;
+  outline: none;
+}
